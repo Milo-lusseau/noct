@@ -1,6 +1,6 @@
 # Noct — démo (chapitres 1 et 2)
 
-**Jouer / télécharger : https://moonlight4320.github.io/noct/**
+**Jouer / télécharger : https://milo-lusseau.github.io/noct/**
 
 Noct, *au-delà de la porte* : jeu de plateforme 2D narratif en pixel art (Unity 6).
 Pour retrouver son corps, Noct doit traverser ses propres cauchemars.
