@@ -2,7 +2,7 @@
 (() => {
   'use strict';
 
-  const SITE_URL = 'https://moonlight4320.github.io/noct/';
+  const SITE_URL = 'https://milo-lusseau.github.io/noct/';
   const root = document.documentElement;
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const $ = (s, c = document) => c.querySelector(s);
