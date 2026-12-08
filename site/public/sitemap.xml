@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://noctgame.fr/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noctgame.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noctgame.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noctgame.fr/"/>
+  </url>
+  <url>
+    <loc>https://noctgame.fr/en/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noctgame.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noctgame.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noctgame.fr/"/>
+  </url>
+  <url>
+    <loc>https://noctgame.fr/univers/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noctgame.fr/univers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noctgame.fr/en/world/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noctgame.fr/univers/"/>
+  </url>
+  <url>
+    <loc>https://noctgame.fr/en/world/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noctgame.fr/univers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noctgame.fr/en/world/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noctgame.fr/univers/"/>
+  </url>
+  <url>
+    <loc>https://noctgame.fr/bestiaire/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noctgame.fr/bestiaire/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noctgame.fr/en/bestiary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noctgame.fr/bestiaire/"/>
+  </url>
+  <url>
+    <loc>https://noctgame.fr/en/bestiary/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noctgame.fr/bestiaire/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noctgame.fr/en/bestiary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noctgame.fr/bestiaire/"/>
+  </url>
+  <url>
+    <loc>https://noctgame.fr/captures/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noctgame.fr/captures/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noctgame.fr/en/screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noctgame.fr/captures/"/>
+  </url>
+  <url>
+    <loc>https://noctgame.fr/en/screenshots/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noctgame.fr/captures/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noctgame.fr/en/screenshots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noctgame.fr/captures/"/>
+  </url>
+  <url>
+    <loc>https://noctgame.fr/presse/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noctgame.fr/presse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noctgame.fr/en/press/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noctgame.fr/presse/"/>
+  </url>
+  <url>
+    <loc>https://noctgame.fr/en/press/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noctgame.fr/presse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noctgame.fr/en/press/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noctgame.fr/presse/"/>
+  </url>
+  <url>
+    <loc>https://noctgame.fr/mentions-legales/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noctgame.fr/mentions-legales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noctgame.fr/en/legal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noctgame.fr/mentions-legales/"/>
+  </url>
+  <url>
+    <loc>https://noctgame.fr/en/legal/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://noctgame.fr/mentions-legales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noctgame.fr/en/legal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noctgame.fr/mentions-legales/"/>
+  </url>
+</urlset>

@@ -1,0 +1,42 @@
+/* Noct, fiche presse A4 (source du PDF). Page non indexée. */
+@font-face { font-family: "Pixelify Sans"; src: url("/assets/fonts/pixelify-sans.woff2") format("woff2"); font-weight: 400 700; }
+@font-face { font-family: "Newsreader"; src: url("/assets/fonts/newsreader-text.woff2") format("woff2"); font-weight: 300 600; font-style: normal; }
+@font-face { font-family: "Newsreader"; src: url("/assets/fonts/newsreader-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #12152b; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "Newsreader", Georgia, serif; color: #d9d6e4; font-size: 9.6pt; line-height: 1.45; }
+img { display: block; max-width: 100%; height: auto; }
+h2 { font-family: "Pixelify Sans", monospace; font-weight: 500; color: #f2c75c; font-size: 11pt; margin: 12px 0 6px; }
+p { margin: 0 0 7px; }
+ul, dl, dd { margin: 0; padding: 0; }
+li { list-style: none; }
+a { color: #9ff0ff; text-decoration: none; }
+
+.sheet { width: 210mm; height: 297mm; padding: 13mm 14mm 10mm; display: grid; grid-template-rows: auto 1fr auto; gap: 7mm; overflow: hidden;
+  background: radial-gradient(90% 50% at 85% 0%, #2a2057 0%, rgba(42, 32, 87, 0) 70%), #12152b; }
+.sheet-head { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid rgba(255, 243, 220, 0.2); padding-bottom: 5mm; }
+.sheet-logo { width: 62mm; image-rendering: pixelated; }
+.sheet-sub { font-style: italic; color: #fff3dc; font-size: 14pt; margin: 4px 0 0 2px; }
+.sheet-tag { font-family: "Pixelify Sans", monospace; color: #f2c75c; font-size: 10pt; border: 1.5px solid #f2c75c; border-radius: 2px; padding: 4px 10px; margin: 0; }
+
+.sheet-grid { display: grid; grid-template-columns: 1fr 62mm; gap: 8mm; min-height: 0; }
+.sheet-lead { font-size: 12pt; line-height: 1.4; color: #fff3dc; margin-bottom: 9px; }
+.sheet-list li { position: relative; padding-left: 13px; margin-bottom: 3px; }
+.sheet-list li::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 6px; height: 6px; background: #f2c75c; }
+.sheet-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-top: 5mm; }
+.sheet-shots img { border-radius: 2px; outline: 1px solid rgba(255, 243, 220, 0.25); image-rendering: pixelated; }
+
+.sheet-side { display: grid; align-content: start; gap: 0; }
+.sheet-art { width: 100%; aspect-ratio: 4 / 4.2; object-fit: cover; object-position: 50% 20%; border-radius: 2px; outline: 1px solid rgba(255, 243, 220, 0.25); image-rendering: pixelated; margin-bottom: 2mm; }
+.sheet-side dl > div { padding: 4px 0; border-top: 1px solid rgba(255, 243, 220, 0.14); }
+.sheet-side dt { font-family: "Pixelify Sans", monospace; color: #f2c75c; font-size: 8.5pt; }
+.sheet-side dd { color: #fff3dc; font-size: 9.2pt; line-height: 1.35; }
+.sheet-side .link { color: #9ff0ff; }
+
+.sheet-foot { display: flex; justify-content: space-between; border-top: 1px solid rgba(255, 243, 220, 0.2); padding-top: 4mm; font-size: 8.5pt; color: #a9adc9; }
+.sheet-foot p { margin: 0; }
+
+@media screen { body { padding: 24px; } .sheet { margin: 0 auto; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5); } }
+@media print { body { padding: 0; } }

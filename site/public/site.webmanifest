@@ -1,0 +1,16 @@
+{
+  "name": "Noct, au-delà de la porte",
+  "short_name": "Noct",
+  "description": "Jeu de plateforme 2D narratif en pixel art. Démo gratuite pour Mac et Windows.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#12152b",
+  "theme_color": "#12152b",
+  "icons": [
+    { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

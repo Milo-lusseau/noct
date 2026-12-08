@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noct, free demo: a narrative pixel-art platformer</title>
+<meta name="description" content="Noct (“beyond the door”): a narrative 2D pixel-art platformer about nightmares and memories. Free demo (chapters 1 and 2) for Mac and Windows.">
+<meta name="theme-color" content="#12152b">
+<meta name="color-scheme" content="dark">
+<meta name="author" content="Milo Lusseau, Rayane Taaroust">
+<link rel="canonical" href="https://noctgame.fr/en/">
+<link rel="alternate" hreflang="fr" href="https://noctgame.fr/">
+<link rel="alternate" hreflang="en" href="https://noctgame.fr/en/">
+<link rel="alternate" hreflang="x-default" href="https://noctgame.fr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Noct">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:title" content="Noct, free demo: a narrative pixel-art platformer">
+<meta property="og:description" content="A young man, his nightmares, a door. Playable demo (chapters 1 and 2), free, for Mac and Windows.">
+<meta property="og:url" content="https://noctgame.fr/en/">
+<meta property="og:image" content="https://noctgame.fr/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The NOCT pixel-art logo in front of a full moon and a giant shadow with blue eyes. Free demo, Mac and Windows.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Noct, free demo: a narrative pixel-art platformer">
+<meta name="twitter:description" content="A young man, his nightmares, a door. Playable demo (chapters 1 and 2), free, for Mac and Windows.">
+<meta name="twitter:image" content="https://noctgame.fr/assets/og.png">
+<meta name="twitter:image:alt" content="The NOCT pixel-art logo in front of a full moon and a giant shadow with blue eyes.">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/pixelify-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" href="/assets/img/01-keyart-portrait.webp" imagesrcset="/assets/img/01-keyart-portrait-sm.webp 720w, /assets/img/01-keyart-portrait.webp 1600w" imagesizes="(min-width: 901px) 52vw, 100vw" fetchpriority="high">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script src="/assets/js/site.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://noctgame.fr/#website",
+   "name": "Noct",
+   "alternateName": "Noct : au-delà de la porte",
+   "url": "https://noctgame.fr/",
+   "inLanguage": [
+    "fr-FR",
+    "en"
+   ],
+   "publisher": {
+    "@id": "https://milolusseau.com/#person"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://milolusseau.com/#person",
+   "name": "Milo Lusseau",
+   "url": "https://milolusseau.com",
+   "sameAs": [
+    "https://www.linkedin.com/in/milo-lusseau",
+    "https://github.com/Milo-lusseau",
+    "https://milo-lusseau.itch.io"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://noctgame.fr/#rayane-taaroust",
+   "name": "Rayane Taaroust"
+  },
+  {
+   "@type": "VideoGame",
+   "@id": "https://noctgame.fr/#game",
+   "name": "Noct",
+   "alternateName": "Noct : au-delà de la porte",
+   "description": "A narrative 2D pixel-art platformer. To get his body back, Noct has to cross his own nightmares. Free demo v0.3 (chapters 1 and 2) for Mac and Windows.",
+   "genre": [
+    "Platformer",
+    "Narrative game",
+    "Pixel art"
+   ],
+   "gamePlatform": [
+    "Mac",
+    "Windows"
+   ],
+   "operatingSystem": "macOS (Apple Silicon, Intel), Windows 64-bit",
+   "applicationCategory": "Game",
+   "playMode": "SinglePlayer",
+   "keywords": "Noct, platformer, pixel art, narrative game, indie game, Unity 6, free demo, Mac, Windows",
+   "url": "https://noctgame.fr/en/",
+   "inLanguage": "en",
+   "image": "https://noctgame.fr/assets/og.png",
+   "screenshot": [
+    "https://noctgame.fr/assets/img/05-combat.webp",
+    "https://noctgame.fr/assets/img/04-ecran-titre.webp",
+    "https://noctgame.fr/assets/img/02-horloge-hibou.webp",
+    "https://noctgame.fr/assets/img/06-horloge-saut.webp",
+    "https://noctgame.fr/assets/img/07-carte-du-reve.webp",
+    "https://noctgame.fr/assets/img/08-menu-pause.webp"
+   ],
+   "author": [
+    {
+     "@id": "https://milolusseau.com/#person"
+    },
+    {
+     "@id": "https://noctgame.fr/#rayane-taaroust"
+    }
+   ],
+   "creator": [
+    {
+     "@id": "https://milolusseau.com/#person"
+    },
+    {
+     "@id": "https://noctgame.fr/#rayane-taaroust"
+    }
+   ],
+   "publisher": {
+    "@id": "https://milolusseau.com/#person"
+   },
+   "copyrightYear": 2026,
+   "softwareVersion": "0.3",
+   "sameAs": [
+    "https://milo-lusseau.itch.io/noct",
+    "https://github.com/Milo-lusseau/noct"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://noctgame.fr/en/#download",
+    "category": "free"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://noctgame.fr/en/#webpage",
+   "url": "https://noctgame.fr/en/",
+   "name": "Noct, free demo: a narrative pixel-art platformer",
+   "description": "Noct (“beyond the door”): a narrative 2D pixel-art platformer about nightmares and memories. Free demo (chapters 1 and 2) for Mac and Windows.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://noctgame.fr/#website"
+   },
+   "about": {
+    "@id": "https://noctgame.fr/#game"
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body class="is-home">
+<a class="skip" href="#contenu">Skip to content</a>
+<header class="site-header" data-header>
+  <div class="bar">
+    <a class="brand" href="/en/" aria-label="Noct, home"><img src="/assets/brand/noct-logo.svg" alt="" width="84" height="22"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu><span class="bars" aria-hidden="true"><span></span></span>Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <ul><li><a href="/en/world/">World</a></li><li><a href="/en/bestiary/">Bestiary</a></li><li><a href="/en/screenshots/">Screenshots</a></li><li><a href="/en/press/">Press</a></li></ul>
+      <div class="lang" role="group" aria-label="Language"><span aria-current="true">EN</span><a href="/" hreflang="fr" lang="fr" aria-label="Version française">FR</a></div>
+    </nav>
+    <a class="btn btn-small" href="#download">Download</a>
+  </div>
+</header>
+<main id="contenu">
+<section class="hero" aria-labelledby="titre-noct">
+  <canvas class="stars" aria-hidden="true"></canvas>
+  <div class="hero-art" aria-hidden="true">
+    <img src="/assets/img/01-keyart-portrait.webp" srcset="/assets/img/01-keyart-portrait-sm.webp 720w, /assets/img/01-keyart-portrait.webp 1600w" sizes="(min-width: 901px) 52vw, 100vw" width="1600" height="2000" alt="" fetchpriority="high">
+  </div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 id="titre-noct" class="hero-title" data-enter="0">
+        <img class="logo" src="/assets/brand/noct-logo.svg" width="504" height="132" alt="Noct">
+        <span class="sub" lang="fr">au-delà de la porte</span>
+      </h1>
+      <p class="hero-lead" data-enter="1">A narrative pixel-art platformer. To get his body back, Noct has to cross his own nightmares.</p>
+      <p class="badge" data-enter="2"><span class="pip" aria-hidden="true"></span>Free demo · Chapters 1 and 2</p>
+      <div class="cta" data-cta data-enter="3">
+        <a class="btn btn-primary" data-os="mac" href="https://github.com/Milo-lusseau/noct/releases/latest/download/Noct-Demo-Mac.zip"><svg class="btn-ico" viewBox="0 0 8 8" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h2v4h2v1H6v1H5v1H3V6H2V5H1V4h2z"/><path fill="currentColor" d="M0 7h8v1H0z"/></svg><span class="btn-txt"><strong>Download for Mac</strong><small>Apple Silicon and Intel · 56&nbsp;MB</small></span></a>
+        <a class="btn btn-primary" data-os="win" href="https://github.com/Milo-lusseau/noct/releases/latest/download/Noct-Demo-Windows.zip"><svg class="btn-ico" viewBox="0 0 8 8" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h2v4h2v1H6v1H5v1H3V6H2V5H1V4h2z"/><path fill="currentColor" d="M0 7h8v1H0z"/></svg><span class="btn-txt"><strong>Download for Windows</strong><small>Windows 64-bit · 48&nbsp;MB</small></span></a>
+      </div>
+      <p class="cta-alt" data-cta-alt data-enter="4" hidden></p>
+      <div class="share" data-share data-enter="3" hidden>
+        <p>Noct is played on a computer (Mac or Windows). Send yourself this page to download it later.</p>
+        <button class="btn btn-primary" type="button" data-share-btn><span class="btn-txt"><strong>Send me the link</strong><small>Share or copy the address</small></span></button>
+        <p class="share-status" role="status" aria-live="polite" data-share-status></p>
+      </div>
+      <p class="hero-credit" data-enter="5">A game by Milo Lusseau and Rayane Taaroust · demo v0.3</p>
+    </div>
+  </div>
+</section>
+<section class="section story" id="story" aria-labelledby="h-histoire">
+  <div class="wrap story-grid">
+    <div class="story-text">
+      <h2 id="h-histoire">One night, his soul slips halfway out of his body.</h2>
+      <p class="lead">Noct has nightmares. Not the kind you forget by breakfast: the kind that come back, that know his bedroom and his fears.</p>
+      <p>That night, something gives way. His soul slides out of him, steps through a door and lands in a dark world, the exact portrait of everything he dreads.</p><p>To get back into his body, he will have to defeat the Nightmares one by one and gather, along the way, the fragments of happy memories they hold.</p>
+      <a class="more" href="/en/world/">Read the story and explore the world</a>
+    </div>
+    <div class="story-art">
+      <img class="emblem" src="/assets/img/ame.webp" width="520" height="413" loading="lazy" decoding="async" alt="Noct’s soul: a pale circle half-consumed by golden rays, like a moon in eclipse.">
+    </div>
+  </div>
+  <div class="wrap">
+    <dl class="figures"><div><dt>playable chapters</dt><dd>2</dd></div><div><dt>bosses to face</dt><dd>10</dd></div><div><dt>powers to earn</dt><dd>8</dd></div><div><dt>letters to find</dt><dd>8</dd></div></dl>
+  </div>
+</section>
+<section class="section deep" id="chapters" aria-labelledby="h-chapitres">
+  <div class="wrap">
+    <h2 id="h-chapitres" class="center-h">Two chapters, two nights.</h2>
+    <div class="chapter-grid">
+      <article class="chapter">
+        <img class="shot" src="/assets/img/02-horloge-hibou.webp" srcset="/assets/img/02-horloge-hibou-sm.webp 720w, /assets/img/02-horloge-hibou.webp 1372w" sizes="(min-width: 900px) 560px, 92vw" width="1372" height="861" loading="lazy" decoding="async" alt="A night world of stopped clocks and an owl; the on-screen text reads (in French): “Tick. Tock. Time no longer passes here: every sleepless night has stopped.”">
+        <h3>Chapter 1 · The Nightmares</h3>
+        <p>A prologue in his bedroom, a tutorial guided by a ghostly reflection, then six worlds to cross. Every boss you defeat leaves behind a power without which the next one stays out of reach.</p>
+        <a class="more" href="/en/world/#chapter-1">Chapter 1 in detail</a>
+      </article>
+      <article class="chapter chapter-2">
+        <img class="shot" src="/assets/img/05-combat.webp" srcset="/assets/img/05-combat-sm.webp 720w, /assets/img/05-combat.webp 1372w" sizes="(min-width: 900px) 560px, 92vw" width="1372" height="861" loading="lazy" decoding="async" alt="Fighting the Carousel Master at the foot of a great carousel of lights, under a full moon.">
+        <h3>Chapter 2 · The Forgotten Dreams</h3>
+        <p>From the Inside-Out Station, five regions whose memory has been emptied by the Erasures. You have to explore them, defend them, and recover the erased name of the one who watched over him.</p>
+        <a class="more" href="/en/world/#chapter-2">Chapter 2 in detail</a>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="section night" id="bestiary" aria-labelledby="h-bestiaire">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="h-bestiaire">The ones waiting for you.</h2>
+      <div class="story-text"><p class="lead">Ten bosses, two chapters. Eight of them can be seen up close in the bestiary; the Great Reflection and the Guardian keep their secret.</p><a class="more" href="/en/bestiary/">Open the bestiary</a></div>
+    </div>
+    <ul class="cast"><li><a href="/en/bestiary/#hurleur"><img src="/assets/sprites/stills/hurleur.webp" width="192" height="128" loading="lazy" decoding="async" alt=""><span>The Howler</span></a></li><li><a href="/en/bestiary/#insomnie"><img src="/assets/sprites/stills/insomnie.webp" width="192" height="128" loading="lazy" decoding="async" alt=""><span>Insomnia</span></a></li><li><a href="/en/bestiary/#placard"><img src="/assets/sprites/stills/placard.webp" width="192" height="128" loading="lazy" decoding="async" alt=""><span>The Wardrobe</span></a></li><li><a href="/en/bestiary/#censeur"><img src="/assets/sprites/stills/censeur.webp" width="192" height="128" loading="lazy" decoding="async" alt=""><span>The Censor</span></a></li><li><a href="/en/bestiary/#la-fanee"><img src="/assets/sprites/stills/la-fanee.webp" width="192" height="128" loading="lazy" decoding="async" alt=""><span>The Withered One</span></a></li><li><a href="/en/bestiary/#funambule"><img src="/assets/sprites/stills/funambule.webp" width="192" height="128" loading="lazy" decoding="async" alt=""><span>The Tightrope Walker</span></a></li><li><a href="/en/bestiary/#maitre-des-maneges"><img src="/assets/sprites/stills/maitre-des-maneges.webp" width="192" height="128" loading="lazy" decoding="async" alt=""><span>The Carousel Master</span></a></li><li><a href="/en/bestiary/#oubli"><img src="/assets/sprites/stills/oubli.webp" width="192" height="128" loading="lazy" decoding="async" alt=""><span>Oblivion</span></a></li></ul>
+  </div>
+</section>
+<section class="section" id="screenshots" aria-labelledby="h-captures">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="h-captures">Screenshots.</h2>
+      <div class="story-text"><p class="lead">Six screenshots from the demo and the key art, in full size.</p><a class="more" href="/en/screenshots/">See all screenshots</a></div>
+    </div>
+    <ul class="shots teaser-shots"><li><a href="/en/screenshots/" aria-label="See all screenshots : The title screen"><img src="/assets/img/04-ecran-titre.webp" srcset="/assets/img/04-ecran-titre-sm.webp 720w, /assets/img/04-ecran-titre.webp 1372w" sizes="(min-width: 900px) 360px, 92vw" width="1372" height="860" loading="lazy" decoding="async" alt="The title screen: the NOCT logo in pixel letters under a moon, above mountains and pine trees, with the in-game menu (Continue, Saves, Secret code, Options, Quit)."></a></li><li><a href="/en/screenshots/" aria-label="See all screenshots : Lever platforms"><img src="/assets/img/06-horloge-saut.webp" srcset="/assets/img/06-horloge-saut-sm.webp 720w, /assets/img/06-horloge-saut.webp 1372w" sizes="(min-width: 900px) 360px, 92vw" width="1372" height="861" loading="lazy" decoding="async" alt="Noct in front of a copper platform; a message explains that these platforms only move once every lever has been pulled."></a></li><li><a href="/en/screenshots/" aria-label="See all screenshots : The dream map"><img src="/assets/img/07-carte-du-reve.webp" srcset="/assets/img/07-carte-du-reve-sm.webp 720w, /assets/img/07-carte-du-reve.webp 823w" sizes="(min-width: 900px) 360px, 92vw" width="823" height="505" loading="lazy" decoding="async" alt="The chapter 2 dream map: the list of places, from the Inside-Out Station to the Great Carousel, and the path travelled so far."></a></li></ul>
+  </div>
+</section>
+<section class="section deep" id="controls" aria-labelledby="h-commandes">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="h-commandes">Keyboard or controller.</h2>
+      <p class="lead">Plug in an Xbox, PlayStation or Switch Pro controller: the on-screen button prompts adapt. Otherwise, everything plays on the keyboard.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="keys">
+        <thead><tr><th scope="col">Action</th><th scope="col">Keyboard</th><th scope="col">Xbox controller</th></tr></thead>
+        <tbody><tr><th scope="row">Move</th><td data-label="Keyboard"><span class="grp"><kbd>Z</kbd><kbd>Q</kbd><kbd>S</kbd><kbd>D</kbd></span> <span class="or">or</span> <span class="grp"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span> <span class="or">or</span> <span class="grp" role="img" aria-label="arrow keys"><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd></span></td><td data-label="Xbox controller"><span class="pad">Left stick</span></td></tr><tr><th scope="row">Jump</th><td data-label="Keyboard"><kbd class="wide">Space</kbd> <span class="or">or</span> <kbd>C</kbd></td><td data-label="Xbox controller"><span class="pad">A</span></td></tr><tr><th scope="row">Dash</th><td data-label="Keyboard"><kbd>K</kbd> <span class="or">or</span> <kbd>X</kbd></td><td data-label="Xbox controller"><span class="pad">X</span></td></tr><tr><th scope="row">Attack</th><td data-label="Keyboard"><kbd>J</kbd> <span class="or">or</span> <kbd>V</kbd></td><td data-label="Xbox controller"><span class="pad">B</span></td></tr><tr><th scope="row">Climb</th><td data-label="Keyboard"><kbd>L</kbd> <span class="or">or</span> <kbd class="wide">Shift</kbd></td><td data-label="Xbox controller"><span class="pad">RT</span></td></tr><tr><th scope="row">Light / shadow form</th><td data-label="Keyboard"><kbd>I</kbd> <span class="or">or</span> <kbd>F</kbd></td><td data-label="Xbox controller"><span class="pad">LB</span></td></tr><tr><th scope="row">Real / dream world</th><td data-label="Keyboard"><kbd>O</kbd> <span class="or">or</span> <kbd>G</kbd></td><td data-label="Xbox controller"><span class="pad">LT</span></td></tr><tr><th scope="row">Interact</th><td data-label="Keyboard"><kbd>E</kbd></td><td data-label="Xbox controller"><span class="pad">Y</span></td></tr><tr><th scope="row">Pause</th><td data-label="Keyboard"><kbd class="wide">Esc</kbd></td><td data-label="Xbox controller"><span class="pad">Menu</span></td></tr></tbody>
+      </table>
+    </div>
+    <p class="controls-note">The powers you earn along the way have their own keys, listed in the pause menu.</p>
+  </div>
+</section>
+<section class="section" id="download" aria-labelledby="h-telecharger">
+  <div class="wrap">
+    <div class="download-head">
+      <h2 id="h-telecharger">Download the demo.</h2>
+      <p class="lead">Free, no account needed. Version 0.3, chapters 1 and 2. A compressed file to unzip, no installer.</p>
+    </div>
+    <div class="platforms" data-platforms>
+      <article class="platform" data-os="mac">
+        <header data-mine="For your device"><h3>Mac</h3><p class="meta">Apple Silicon and Intel · 56&nbsp;MB</p></header>
+        <a class="btn btn-primary" href="https://github.com/Milo-lusseau/noct/releases/latest/download/Noct-Demo-Mac.zip"><svg class="btn-ico" viewBox="0 0 8 8" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h2v4h2v1H6v1H5v1H3V6H2V5H1V4h2z"/><path fill="currentColor" d="M0 7h8v1H0z"/></svg><span class="btn-txt"><strong>Download for Mac</strong><small>Noct-Demo-Mac.zip</small></span></a>
+        <ol class="steps"><li>Unzip the archive with a double-click.</li><li>Drag <strong>Noct</strong> into your Applications folder.</li><li>On first launch, macOS blocks the app because it is not signed by Apple. Open <strong>System Settings › Privacy &amp; Security</strong>, then click <strong>“Open Anyway”</strong>. Right-clicking Noct › <strong>Open</strong> works too.</li></ol>
+      </article>
+      <article class="platform" data-os="win">
+        <header data-mine="For your device"><h3>Windows</h3><p class="meta">Windows 64-bit · 48&nbsp;MB</p></header>
+        <a class="btn btn-primary" href="https://github.com/Milo-lusseau/noct/releases/latest/download/Noct-Demo-Windows.zip"><svg class="btn-ico" viewBox="0 0 8 8" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h2v4h2v1H6v1H5v1H3V6H2V5H1V4h2z"/><path fill="currentColor" d="M0 7h8v1H0z"/></svg><span class="btn-txt"><strong>Download for Windows</strong><small>Noct-Demo-Windows.zip</small></span></a>
+        <ol class="steps"><li>Extract the archive: a <strong>Noct-Demo</strong> folder appears.</li><li>Open it and run <strong>Noct.exe</strong> (don’t launch it from inside the archive).</li><li>If SmartScreen shows up, click <strong>“More info”</strong>, then <strong>“Run anyway”</strong>.</li></ol>
+      </article>
+    </div>
+    <div class="notes"><p><strong>Controller recommended.</strong> Noct also plays on the keyboard, but it breathes best on a controller.</p><p><strong>Automatic saving.</strong> The Continue button takes you back to the last lantern.</p><p><strong>Looking for another build?</strong> <a class="link" href="https://github.com/Milo-lusseau/noct/releases">Every release</a> is on GitHub.</p></div>
+    <div class="share share-block" data-share hidden>
+      <p>Noct is played on a computer, not on a phone. Send yourself this page to download it from your Mac or PC.</p>
+      <button class="btn btn-primary" type="button" data-share-btn><span class="btn-txt"><strong>Send me the link</strong><small>Share or copy the address</small></span></button>
+      <p class="share-status" role="status" aria-live="polite" data-share-status></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-sign">
+        <a href="/en/" class="foot-logo" aria-label="Noct, home"><img src="/assets/brand/noct-logo.svg" alt="" width="105" height="28" loading="lazy"></a>
+        <p>Designed and developed by <strong>Milo Lusseau</strong> &amp; <strong>Rayane Taaroust</strong>.</p>
+        <p>Milo Lusseau: <a class="link" href="https://milolusseau.com" rel="me">portfolio</a> · <a class="link" href="https://www.linkedin.com/in/milo-lusseau" rel="me">LinkedIn</a> · <a class="link" href="https://github.com/Milo-lusseau" rel="me">GitHub</a></p>
+        <img class="milo" src="/assets/brand/milo-mot-creme.svg" width="96" height="43" alt="Milo Lusseau" loading="lazy">
+      </div>
+      <nav class="foot-nav" aria-labelledby="foot-nav-h">
+        <h2 id="foot-nav-h">The site</h2>
+        <ul><li><a href="/en/">Home</a></li><li><a href="/en/world/">World</a></li><li><a href="/en/bestiary/">Bestiary</a></li><li><a href="/en/screenshots/">Screenshots</a></li><li><a href="/en/press/">Press</a></li><li><a href="/en/legal/">Legal notice</a></li><li><a href="/" hreflang="fr" lang="fr">Version française</a></li></ul>
+      </nav>
+      <div class="foot-credits">
+        <h2>Credits</h2>
+        <p>Made with Unity 6. Character controller inspired by <em>Celeste Movement</em> by Mix and Jam.</p><p>Fonts: Pixelify Sans and Newsreader, under the SIL Open Font License (OFL).</p><p>This demo is a work-in-progress build (v0.3): it may contain bugs and will keep evolving.</p>
+        <p><a class="link" href="https://github.com/Milo-lusseau/noct/releases">Code and releases on GitHub</a> · <a class="link" href="https://milo-lusseau.itch.io/noct">Noct on itch.io</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 Milo Lusseau &amp; Rayane Taaroust</p>
+      <p><a class="link" href="/en/legal/">Legal notice</a></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
